@@ -6,9 +6,7 @@ The aim of my project is to recreate the analysis from paper 3. The aim of that 
 **What type of analysis?**
 The figures show flow charts for how the analyses will be performed where each number indicates the order. The figures also show the outputs from each analysis and how much time each analysis will approximetely take.
 
-![](file:///home/chelsea/Dokument/X4/Genome%20analysis/Projekt/Figure%20genome%20pic.png)
-
-![](file:///home/chelsea/Dokument/X4/Genome%20analysis/Projekt/Figure%20rna.png)
+![](/home/chelsea/Dokument/X4/Genome%20analysis/Projekt/Figure%20rna.png)
 
 **Time frame**
 
