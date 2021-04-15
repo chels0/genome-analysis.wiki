@@ -1,5 +1,18 @@
+### What is Canu?
 Software for the assemble of pacbio long reads. 
 
+### How did I run Canu?
+I ran Canu with the command: 
+Where the flags.................. mean
+
+### Results
+The results were several files for example a fasta files with the contigs, a report, unitigs and others. The report states a couple of things about my results, for example how many contigs I have, how many reads have overlaps and so on. 
+
+### Discussion
+It is kind of hard to draw any conclusions from the assembly report. The fact that I got 2 contigs is a good sign since that were as many contigs the authors of the original article got. After the validation I will probably be able to draw more conclusions
+
+## Manual questions about the assembly
+ 
 **What information can you get from the plots and reports given by the assembler (if**
 **you get any)?**
 From the report you can get information about:
