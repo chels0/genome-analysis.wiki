@@ -2,8 +2,16 @@
 Software for the assemble of pacbio long reads. 
 
 ### How did I run Canu?
-I ran Canu with the command: 
-Where the flags.................. mean
+I ran Canu version 2.0 with the command: canu -p assembly -d analysis/01_canu/ genomeSize=3m -pacbio raw_data/DNA_raw_data/ERR2028*.
+
+-p prefix 
+
+-d outdirectory
+
+genomesize is size of genome
+
+-pacbio specifies pacbio data
+
 
 ### Results
 The results were several files for example a fasta files with the contigs, a report, unitigs and others. The report states a couple of things about my results, for example how many contigs I have, how many reads have overlaps and so on. 
