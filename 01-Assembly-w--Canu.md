@@ -3,6 +3,7 @@ Software for the assemble of pacbio long reads.
 
 ### How did I run Canu?
 I ran Canu version 2.0 with the command: canu -p assembly -d analysis/01_canu/ genomeSize=3m -pacbio raw_data/DNA_raw_data/ERR2028*.
+See [script](https://github.com/chels0/genome-analysis/blob/main/code/01_canu_script.sh) for more detailed code
 
 -p prefix 
 
@@ -12,9 +13,8 @@ genomesize is size of genome
 
 -pacbio specifies pacbio data
 
-
 ### Results
-The results were several files for example a fasta files with the contigs, a report, unitigs and others. The report states a couple of things about my results, for example how many contigs I have, how many reads have overlaps and so on. The most important result is the [contigs.fasta](https://github.com/chels0/genome-analysis/blob/main/analysis/01_canu/assembly.contigs.fasta)  file, which contains the contigs used for further analysis. 
+The results were several files for example a fasta files with the [contigs](https://github.com/chels0/genome-analysis/blob/main/analysis/01_canu/assembly.contigs.fasta), [a report](https://github.com/chels0/genome-analysis/blob/main/analysis/01_canu/assembly.report), unitigs and others. The report states a couple of things about my results, for example how many contigs I have, how many reads have overlaps and so on. The most important result is the [contigs.fasta](https://github.com/chels0/genome-analysis/blob/main/analysis/01_canu/assembly.contigs.fasta)  file, which contains the contigs used for further analysis. 
 
 ### Discussion
 It is kind of hard to draw any conclusions from the assembly report. The fact that I got 2 contigs is a good sign since that were as many contigs the authors of the original article got. After the validation I will probably be able to draw more conclusions
