@@ -14,7 +14,7 @@ genomesize is size of genome
 
 
 ### Results
-The results were several files for example a fasta files with the contigs, a report, unitigs and others. The report states a couple of things about my results, for example how many contigs I have, how many reads have overlaps and so on. 
+The results were several files for example a fasta files with the contigs, a report, unitigs and others. The report states a couple of things about my results, for example how many contigs I have, how many reads have overlaps and so on. The most important result is the [contigs.fasta](https://github.com/chels0/genome-analysis/blob/main/analysis/01_canu/assembly.contigs.fasta)  file, which contains the contigs used for further analysis. 
 
 ### Discussion
 It is kind of hard to draw any conclusions from the assembly report. The fact that I got 2 contigs is a good sign since that were as many contigs the authors of the original article got. After the validation I will probably be able to draw more conclusions
