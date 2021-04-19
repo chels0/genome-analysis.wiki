@@ -26,3 +26,14 @@ To create the dotplot I ran the command: mummerplot -R ../../raw_data/reference/
 
 See [script](https://github.com/chels0/genome-analysis/blob/main/code/02_mummer_script.sh) for details.
 
+## How did I run Quast?
+I ran Quast 4.54 with the command: quast.py -R ../../raw_data/reference/OBMB01.fasta --threads 1 ../01_canu/assembly.contigs.fasta
+
+The [program options](http://quast.sourceforge.net/docs/manual.html#sec2.3) used were:
+-R: specifies reference genome
+--threads: specifies how many nodes to be used
+
+See [script](https://github.com/chels0/genome-analysis/blob/main/code/02_quast_script.sh) for details.
+
+
+
