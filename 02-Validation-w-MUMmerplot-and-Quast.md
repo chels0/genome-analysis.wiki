@@ -35,5 +35,14 @@ The [program options](http://quast.sourceforge.net/docs/manual.html#sec2.3) used
 
 See [script](https://github.com/chels0/genome-analysis/blob/main/code/02_quast_script.sh) for details.
 
+## Results
+The results from MUMmerplot is the following image:
 
+![MUMmerplot](https://github.com/chels0/genome-analysis/blob/main/analysis/02_mummerplot/mummer.png)
 
+You can see the two contigs, where one is very small. 
+
+The results from quast is a [pdf](https://github.com/chels0/genome-analysis/blob/main/analysis/02_quast/quast_results/results_2021_04_14_16_35_21/report.pdf) containing information about GC contents, lengths of the contigs, N50 values, missassemblies and more.
+
+## Discussion
+The results from Quast and MUMmerplot compliments each other as Quast provides som more technical details about the assembly while MUMmerplot shows graphically how well the assembly matches the reference. The MUMmerplot is split into two equal lines, meaning that the circular DNA of the bacteria got cut at a different place than the reference. But since there is symmetry among the lines, you can see that my assembly matches the reference very well. (skriv mer om quast)
