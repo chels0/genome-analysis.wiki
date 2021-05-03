@@ -1,6 +1,27 @@
-## What is BWA?
+## What is [BWA](http://bio-bwa.sourceforge.net/bwa.shtml)?
+BWA is a software package for mapping sequences against reference genomes. BWA first constructs an index of the reference genome and then it can use three different algorithms for the mapping. For this project, BWA mem was used. BWA mem is recommended for high quality queries and is faster and more accurate.
 
 ## How did I run BWA?
+BWA was first run with the command:
+
+bwa index -p index_mapping assembly.contigs.fasta
+
+Flags meaning:
+
+p - prefix
+
+Then the BWA mem command was used and piped to samtools sort which sorts the output from bwa mem and returns a sorted bam file instead of a large sam file. The command was used in a for loop so that each read could be mapped in the same script. The for loop iterates a .txt file with the prefix of every read. 
+
+
+for prefix in $(cat prefix_p1_file.txt)
+do
+	bwa mem -t 2 index_mapping /home/chels/genome-analysis/raw_data/RNA_trimmed_reads/${prefix}_P1.trim.fastq.gz /home/chels/genome-analysis/raw_data/RNA_trimmed_reads/${prefix}_P2.trim.fastq.gz | samtools sort -@ 2 -o ${prefix}.sorted.bam -;
+done
+
+Flags for bwa mem:
+
+t - threads
+
 
 ## Results
 
