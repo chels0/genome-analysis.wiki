@@ -14,16 +14,26 @@ Then the BWA mem command was used and piped to samtools sort which sorts the out
 
 
 for prefix in $(cat prefix_p1_file.txt)
+
 do
-	bwa mem -t 2 index_mapping /home/chels/genome-analysis/raw_data/RNA_trimmed_reads/${prefix}_P1.trim.fastq.gz /home/chels/genome-analysis/raw_data/RNA_trimmed_reads/${prefix}_P2.trim.fastq.gz | samtools sort -@ 2 -o ${prefix}.sorted.bam -;
+
+bwa mem -t 2 index_mapping /home/chels/genome-analysis/raw_data/RNA_trimmed_reads/${prefix}_P1.trim.fastq.gz /home/chels/genome-analysis/raw_data/RNA_trimmed_reads/${prefix}_P2.trim.fastq.gz | samtools sort -@ 2 -o ${prefix}.sorted.bam -;
+
 done
 
 Flags for bwa mem:
 
 t - threads
 
+Flags for [samtools](http://www.htslib.org/doc/samtools-sort.html):
+
+-@ threads
+-o outfile 
+
+See [code](https://github.com/chels0/genome-analysis/blob/main/code/08_bwa_script.sh) for details
 
 ## Results
+The results were one bam file for each read
 
 ## Discussion
-
+There is not much to discuss
