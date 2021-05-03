@@ -26,4 +26,4 @@ See [code](https://github.com/chels0/genome-analysis/blob/main/code/06_trimmomat
 The results were trimmed forward, reverse, paired and unpaired reads.
 
 ## Discussion
-How good the trimming is discussed in section 07 
+How good the trimming is discussed in section [07 Trimmed RNA read quality check with FastQC](https://github.com/chels0/genome-analysis/wiki/07-Trimmed-RNA-Quality-check-with-FastQC)
