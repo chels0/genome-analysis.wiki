@@ -1,8 +1,8 @@
-### What is Canu?
+### Canu -brief description
 Software for the assemble of pacbio long reads. 
 
-### How did I run Canu?
-I ran Canu version 2.0 with the command: canu -p assembly -d analysis/01_canu/ genomeSize=3m -pacbio raw_data/DNA_raw_data/ERR2028*.
+### Running Canu
+Canu version 2.0 was run with the command: canu -p assembly -d analysis/01_canu/ genomeSize=3m -pacbio raw_data/DNA_raw_data/ERR2028*.
 See [script](https://github.com/chels0/genome-analysis/blob/main/code/01_canu_script.sh) for more detailed code
 
 -p prefix 
