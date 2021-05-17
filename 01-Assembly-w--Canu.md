@@ -6,8 +6,6 @@ Canu version 2.0 was run with the command:
 
 canu -p assembly -d analysis/01_canu/ genomeSize=3m -pacbio raw_data/DNA_raw_data/ERR2028*.
 
-See [script](https://github.com/chels0/genome-analysis/blob/main/code/01_canu_script.sh) for more detailed code
-
 [Program options](https://canu.readthedocs.io/en/latest/tutorial.html#tutorial)
 -p prefix 
 
@@ -16,6 +14,8 @@ See [script](https://github.com/chels0/genome-analysis/blob/main/code/01_canu_sc
 -genomesize is size of genome
 
 -pacbio specifies pacbio data
+
+See [script](https://github.com/chels0/genome-analysis/blob/main/code/01_canu_script.sh) for more detailed code
 
 ## Results
 The results were several files, for example a fasta file with the contigs, [a report](https://github.com/chels0/genome-analysis/blob/main/analysis/01_canu/assembly.report), unitigs and others. The report states a couple of things about my results, for example how many contigs I have, how many reads have overlaps and so on. The most important result is the [contigs.fasta](https://github.com/chels0/genome-analysis/blob/main/analysis/01_canu/assembly.contigs.fasta)  file, which contains the contigs used for further analysis. 
