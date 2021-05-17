@@ -1,11 +1,11 @@
-## What is MUMmerplot?
+## MUMmerplot description
 MUMmerplot uses data from MUMmer (among others) to generate dot plots between two assemblies. By comparing my assembled genome to another assemble of the same species, I can get an idea of how good my assemble is. Mummer is a software that takes contig data from assembled genomes as input and outputs a mums file that MUMmerplot uses. Mummer compares the genomes. 
 
-## What is [Quast](https://github.com/ablab/quast)?
+## [Quast](https://github.com/ablab/quast) description
 Quast is a tool for validating genomes through various parameters. It can be used with or without a reference genome.
 
-## How did I run MUMmerplot?
-I first ran mummer 3.23 with the command: mummer -b -c -mum ../../raw_data/reference/OBMB01.fasta ../01_canu/assembly.contigs.fasta > mummer.mums
+## Running MUMmerplot?F
+First, mummer 3.23 was run with the command: mummer -b -c -mum ../../raw_data/reference/OBMB01.fasta ../01_canu/assembly.contigs.fasta > mummer.mums
 
 The [program options](http://mummer.sourceforge.net/manual/#program) used were:
 
@@ -45,4 +45,6 @@ You can see the two contigs, where one is very small.
 The results from quast is a [pdf](https://github.com/chels0/genome-analysis/blob/main/analysis/02_quast/quast_results/results_2021_04_14_16_35_21/report.pdf) containing information about GC contents, lengths of the contigs, N50 values, missassemblies and more.
 
 ## Discussion
-The results from Quast and MUMmerplot compliments each other as Quast provides som more technical details about the assembly while MUMmerplot shows graphically how well the assembly matches the reference. The MUMmerplot is split into two equal lines, meaning that the circular DNA of the bacteria got cut at a different place than the reference. But since there is symmetry among the lines, you can see that my assembly matches the reference very well. (skriv mer om quast)
+The results from Quast and MUMmerplot compliments each other as Quast provides some more technical details about the assembly while MUMmerplot shows graphically how well the assembly matches the reference. The MUMmerplot is split into two equal lines, meaning that the circular DNA of the bacteria got cut at a different place than the reference. But since there is symmetry among the lines, you can see that my assembly matches the reference very well and therefore, assuming that the reference is correct, I can draw the conclusion that my assembly is correct as well. 
+
+Quast shows that the reads all made up 2 contigs, where one is very long, meaning that there is good overlapping since all of the bacterias genome was made up by this one contig.
