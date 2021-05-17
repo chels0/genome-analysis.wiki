@@ -26,7 +26,7 @@ The [Program options](https://htseq.readthedocs.io/en/master/count.html#count) a
 -s: whether data is strand specfic. In this case it was reverse as seen from original article.
 
 ## Results
-The results were 10 .txt files with the mapped reads
+The results were 10 .txt files with the mapped reads, ultimeatly showing expression counts for each gene.
 
 ## Discussion
 There is not much to discuss in this part, see 10_deseq for further analysis.
