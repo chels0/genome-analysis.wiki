@@ -1,5 +1,5 @@
 ## [FastQC](https://www.bioinformatics.babraham.ac.uk/projects/fastqc/) description
-FastQC is a software for easy quality control of Illumina reads. This is a good software to use before and after trimming the reads since you would beforehand know what to trim.
+FastQC is a software for easy quality control of Illumina reads. This is a good software to use before and after trimming the reads since you would beforehand know what to trim. After trimming you can check that the quality of the reads got better.
 
 ## Running FastQC?
 FastQC was run with the command: fastqc /home/chels/genome-analysis/raw_data/RNA_raw_data ERR2036629_1.fastq.gz
