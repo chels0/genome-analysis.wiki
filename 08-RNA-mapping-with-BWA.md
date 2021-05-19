@@ -1,5 +1,5 @@
 ## What is [BWA](http://bio-bwa.sourceforge.net/bwa.shtml)?
-BWA is a software package for mapping sequences against reference genomes. BWA first constructs an index of the reference genome and then it can use three different algorithms for the mapping. For this project, BWA mem was used. BWA mem is recommended for high quality queries and is faster and more accurate.
+BWA is a software package for mapping sequences against reference genomes. BWA first constructs an index of the reference genome and then it can use three different algorithms for the mapping. For this project, BWA mem was used. BWA mem is recommended for high quality queries and is faster and more accurate than the other two algorithms. With this software, RNA reads can be mapped to the assembly.
 
 ## How did I run BWA?
 BWA was first run with the command:
@@ -36,4 +36,4 @@ See [code](https://github.com/chels0/genome-analysis/blob/main/code/08_bwa_scrip
 The results were one bam file for each read
 
 ## Discussion
-There is not much to discuss
+There is not much to discuss. See [09 Read counting](https://github.com/chels0/genome-analysis/wiki/09-Read-counting-with-Htseq) for more discussion
