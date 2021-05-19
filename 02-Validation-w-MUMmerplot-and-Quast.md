@@ -4,7 +4,7 @@ MUMmerplot uses data from MUMmer (among others) to generate dot plots between tw
 ## [Quast](https://github.com/ablab/quast) description
 Quast is a tool for validating genomes through various parameters. It can be used with or without a reference genome.
 
-## Running MUMmerplot?F
+## Running MUMmerplot
 First, mummer 3.23 was run with the command: mummer -b -c -mum ../../raw_data/reference/OBMB01.fasta ../01_canu/assembly.contigs.fasta > mummer.mums
 
 The [program options](http://mummer.sourceforge.net/manual/#program) used were:
@@ -26,8 +26,8 @@ To create the dotplot I ran the command: mummerplot -R ../../raw_data/reference/
 
 See [script](https://github.com/chels0/genome-analysis/blob/main/code/02_mummer_script.sh) for details.
 
-## How did I run Quast?
-I ran Quast 4.54 with the command: quast.py -R ../../raw_data/reference/OBMB01.fasta --threads 1 ../01_canu/assembly.contigs.fasta
+## Running Quast
+Quast 4.54 was run with the command: quast.py -R ../../raw_data/reference/OBMB01.fasta --threads 1 ../01_canu/assembly.contigs.fasta
 
 The [program options](http://quast.sourceforge.net/docs/manual.html#sec2.3) used were:
 -R: specifies reference genome
@@ -47,4 +47,4 @@ The results from quast is a [pdf](https://github.com/chels0/genome-analysis/blob
 ## Discussion
 The results from Quast and MUMmerplot compliments each other as Quast provides some more technical details about the assembly while MUMmerplot shows graphically how well the assembly matches the reference. The MUMmerplot is split into two equal lines, meaning that the circular DNA of the bacteria got cut at a different place than the reference. But since there is symmetry among the lines, you can see that my assembly matches the reference very well and therefore, assuming that the reference is correct, I can draw the conclusion that my assembly is correct as well. 
 
-Quast shows that the reads all made up 2 contigs, where one is very long, meaning that there is good overlapping since all of the bacterias genome was made up by this one contig.
+Quast shows that the reads all made up 2 contigs, where one is very long. Since the authors of the original article has one short contig which they believed were contamintion, my big contig is probably the entire bacteria genome. The fact that the entire genome was one contigous sequence implies that there is good overlapping.
