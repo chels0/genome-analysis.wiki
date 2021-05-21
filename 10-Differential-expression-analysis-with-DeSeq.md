@@ -18,4 +18,6 @@ Along with the plot, DEseq2 also outputted a report where each of the genes and 
 Information from the report was used to create two files for genes with positive and negative log fold change values where the gene product is shown.
 
 ## Discussion 
-From the results I have four genes with positive log fold change values and five genes with negative log fold values. None of these genes are highly differentially expressed in the authors 
+From the results I have four genes with positive log fold change values and five genes with negative log fold values. None of these genes are highly differentially expressed in the authors data. Only two of the genes can be found in the authors data, but they are not highly differentiated. Why this is could be because of an error with either the annotation or the assembly. 
+
+The authors conclude that genes related to motility and ATP syntehsis were very differianteiatied between the two groups. However this is nothing that I conclude from my results. 
