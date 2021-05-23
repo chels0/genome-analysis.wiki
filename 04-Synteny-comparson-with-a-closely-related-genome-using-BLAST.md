@@ -10,10 +10,10 @@ This analysis was run locally without any commands in the terminal. The genome f
 The file [assembly.contigs.fasta](https://github.com/chels0/genome-analysis/blob/main/analysis/01_canu/assembly.contigs.fasta) from Canu was aligned against the other strain's genome using online [BLAST](https://blast.ncbi.nlm.nih.gov/Blast.cgi?PAGE=MegaBlast&PROGRAM=blastn&BLAST_PROGRAMS=megaBlast&PAGE_TYPE=BlastSearch&BLAST_SPEC=blast2seq&DATABASE=n/a&QUERY=&SUBJECTS=) with the "Align two or more sequences" box checked. 
 
 ## Results
-The result from the alignment of the two genomes was a dot plot where the assembly is on the y axis and the other strain is on the x axis.
+The result from the alignment of the two genomes was a dot plot where the assembly is on the x axis and the other strain is on the y axis.
 
 ![](https://github.com/chels0/genome-analysis/blob/main/analysis/04_BLAST_synteny/synteny.png)
 
-## Discussion
+## Discussion (FEL SKRIV OM)
 There is quite a lot of synteny between the two strains. You can see a clear inversion as well as one big indel, where my assembled genome seem to lack some nucleotides. Shown is also some smaller indels and translocations. This one big indel could be the gene realted to nitrogen fixation as mentioned in the synteny descsription. The line in the top right corner could either be a translocation or just part of the line due to how the bacteria was cut since their genome is circular.
 
