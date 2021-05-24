@@ -4,7 +4,7 @@ DEseq2 is an R package for detecting differenatially expressed genes by comparin
 ## Running DEseq2
 DEseq2 was run with the following [R script](https://github.com/chels0/genome-analysis/blob/main/code/10_Deseq_script.R) in R.
 
-DEseq2 outputs a report with the genes and their log fold change values. The report was filtered for log fold change values above 4 and below -4. 16 genes were found to be overexpressed or underexpressed. These genes were extracted from the .gff file except for the genes which produced hypothetical proteins into a .txt to find the proteins the genes express.
+DEseq2 outputs a report with the genes and their log fold change values. The report was filtered for log fold change values above 4 and below -4. 19 genes were found to be overexpressed or underexpressed. These genes were extracted from the .gff file except for the genes which produced hypothetical proteins into a .txt to find the proteins the genes express.
 
 Example code:
 grep -E 'ID=IOIGBGAE_00985|ID=IOIGBGAE_01451|ID=IOIGBGAE_01452|ID=IOIGBGAE_01453|ID=IOIGBGAE_01454|ID=IOIGBGAE_01645|ID=IOIGBGAE_01844|ID=IOIGBGAE_02170|ID=IOIGBGAE_02173|ID=IOIGBGAE_02177|ID=IOIGBGAE_02179' ../03_prokka/assembly/assembly.gff > negative_fold_change_with_hypothetical_proteins.txt
@@ -12,7 +12,7 @@ grep -E 'ID=IOIGBGAE_00985|ID=IOIGBGAE_01451|ID=IOIGBGAE_01452|ID=IOIGBGAE_01453
 grep -vwE "(hypothetical protein)" negative_log_change.txt > negative_log_change_no_hypothetical.txt
 
 ## Results
-The result is visualized in a MA-plot where each dot represents a gene. The x-axis is the mean amount of reads and on the y-axis is the log fold change for each gene. On the positive y-axis is one of the conditions and on the negative y-axis is the other condition. The value on the y-axis will indicate the expression difference between the conditions. For example, a dot with y value of 3 means that in that gene, the expression value is 10^3 times higher in that condition compared to the other condition. A y value of -3 means that in that gene, the expression value is 10^3 times lower in that condition compared to the other condition.
+The result is visualized in a MA-plot where each dot represents a gene. The x-axis is the mean amount of reads and on the y-axis is the log fold change for each gene. Log fold change is how the quantity changes from one condition to the other in logarithmic scale. In this case, the continuous condition is compared to the batch condition so the log fold change is how much the expression for the continuous culture is increased or decreased compared to the batch condition. On the positive y-axis the continuous culture has increased gene expression for each gene while on the negative y-axis the continuous culture has decreased gene expression for these genes. A positive value of 3 means that the expression is 10³ times higher in the continuous culture and a value of -3 would mean that the expression is 10³ times lower in the continouous culture.
 
 (PLOT)
 
