@@ -1,5 +1,5 @@
 ## What is [Prokka](https://github.com/tseemann/prokka)?
-Prokka is a tool for structurally and functionally annotating bacterial, archea and viral genomes. Structural annotation is a way to find different features of the genome while functional annotation tries to find what function the features has, for example what function a gene has. The most important aspect of Prokka in this case is prodigal which finds protein codeing features (CDS).
+Prokka is a tool for structural and functional annotation of bacteria, archea and viruses. Structural annotation is finding different features of the genome while functional annotation tries to find what function the features has, for example what function a gene has. The most important aspect of Prokka in this case is prodigal which finds protein codeing features (CDS).
 
 ## How did I run Prokka?
 I ran Prokka version 1.12 since that is what the original article used.
