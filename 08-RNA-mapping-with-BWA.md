@@ -10,7 +10,7 @@ Flags meaning:
 
 p - prefix
 
-Then the BWA mem command was used and piped to samtools sort which sorts the output from bwa mem and returns a sorted bam file instead of a large sam file. The command was used in a for loop so that each read could be mapped in the same script. The for loop iterates a .txt file with the prefix of every read. 
+Then the BWA mem command was used and piped to samtools sort which sorts the output from bwa mem and returns a sorted bam file instead of a large sam file. The command was used in a for loop so that each read could be mapped in the same script. The for loop iterates a .txt file with the prefix of every sample.
 
 
 for prefix in $(cat prefix_p1_file.txt)
