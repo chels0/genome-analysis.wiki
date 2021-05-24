@@ -1,4 +1,4 @@
-## [DEseq2](http://www.bioconductor.org/packages/release/bioc/vignettes/DESeq2/inst/doc/DESeq2.html.) description?
+## [DEseq2](http://www.bioconductor.org/packages/release/bioc/vignettes/DESeq2/inst/doc/DESeq2.html.) description
 DEseq2 is an R package for detecting differenatially expressed genes by comparing how the quantity of mapped RNA reads differ under different conditions. It uses the mapped read counts from htseq and estimates the variance-mean dependance (kolla upp vad detta innebär). One of the outputs of DEseq2 is a MA plot, where the log fold change for the conditions is plotted against the mean amount of reads for each gene. 
 
 ## Running DEseq2
@@ -25,22 +25,28 @@ From the plot I can see that there are some genes with a very high positive log 
 
 |Overexpressed genes in continouous culture |Function                                     |
 |-------------------------------------------|---------------------------------------------|
-| Sulfite reductase [ferredoxin]            |Catalyze reaction from sulfite to sulfide    |                   
-| Adenylylsulfate reductase subunit beta    |Catalyze reaction from APS to sulfide and AMP|
+|Sulfite reductase [ferredoxin]             |Catalyze reaction from sulfite to sulfide    |                   
+|Adenylylsulfate reductase subunit beta     |Catalyze reaction from APS to sulfide and AMP|
 |Adenylylsulfate reductase subunit alpha    |Catalyze reaction from APS to sulfide and AMP|                      
 
 |Overexpressed genes in batch culture        | Function                                                           |
 |--------------------------------------------|--------------------------------------------------------------------|
 |Cbb3-type cytochrome c oxidase subunit CcoN1|                                                                    |
 |Cation efflux system protein CusB           |Transmembrane transporter activity                                  |   
-|Cation efflux system protein CusA           |Transmembrane trnansporter activity                                 |
-|Cation efflux system protein CusA           |Transmembrane transporter activity                                  |
+|Cation efflux system protein CusA           |Copper and silver restistance                                       |
+|Cation efflux system protein CusC           |Copper and silver resistance                                        |
 |Cytochrome c4                               |Intermediate electron donor in an anaerobic electron transport chain|
 |Flagellar biosynthesis protein FlhF         |Flagellar biosynthesis                                              |
 |Flagellar biosynthetic protein FlhB         |Flagellar biosynthesis                                              |
 |Flagellar FliL protein                      |Flagellar biosynthesis                                              |
 
-The original article found that the batch cultures had decreased ATP synthesis compared to the continuous 
+The original article found that the batch cultures had decreased counts of transcripts related to ATP synthesis compared to the continuous cultures. However, I do not think I can draw the same conclusions since they found more proteins than I did. 
+
+The batch culture had in the article, overexpressed genes relating to resistance of heavy metals. I have two genes directly relating to copper and silver resistance.
+
+According to the article, the batch culture had more expression of genes relating to motility. In my table, you can see that there are three proteins wher function relates to the synthesis of flagelles which is used for movement. 
+
+
 
 
 
