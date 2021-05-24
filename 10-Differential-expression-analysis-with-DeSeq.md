@@ -23,3 +23,24 @@ Information from the report was used to create two files for genes with positive
 ## Discussion 
 From the plot I can see that there are some genes with a very high positive log fold change value and that there are some genes that have a very low log fold change value. This would mean that the genes on the y-axis have at least 10⁴ higher expression values in the continous condition than in the batch condition and that the genes on the x-axis have at least 10⁴ lower expression values in the continious condition. The following table shows which genes were over expressed for the two conditions:
 
+|Overexpressed genes in continouous culture |Function                                     |
+|-------------------------------------------|---------------------------------------------|
+| Sulfite reductase [ferredoxin]            |Catalyze reaction from sulfite to sulfide    |                   
+| Adenylylsulfate reductase subunit beta    |Catalyze reaction from APS to sulfide and AMP|
+|Adenylylsulfate reductase subunit alpha    |Catalyze reaction from APS to sulfide and AMP|                      
+
+|Overexpressed genes in batch culture        | Function                                                           |
+|--------------------------------------------|--------------------------------------------------------------------|
+|Cbb3-type cytochrome c oxidase subunit CcoN1|                                                                    |
+|Cation efflux system protein CusB           |Transmembrane transporter activity                                  |   
+|Cation efflux system protein CusA           |Transmembrane trnansporter activity                                 |
+|Cation efflux system protein CusA           |Transmembrane transporter activity                                  |
+|Cytochrome c4                               |Intermediate electron donor in an anaerobic electron transport chain|
+|Flagellar biosynthesis protein FlhF         |Flagellar biosynthesis                                              |
+|Flagellar biosynthetic protein FlhB         |Flagellar biosynthesis                                              |
+|Flagellar FliL protein                      |Flagellar biosynthesis                                              |
+
+
+
+
+
