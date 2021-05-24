@@ -21,4 +21,5 @@ Along with the plot, DEseq2 also outputted a report where each of the genes and 
 Information from the report was used to create two files for genes with positive and negative log fold change values where the gene product is shown.
 
 ## Discussion 
-From the plot I can see that there are some genes with a very high positive log fold change value and that there are some genes that have a very low log fold change value. This would mean that the genes on the y-axis have at least 10⁴ higher expression values in the continous condition than in the batch condition and that the genes on the x-axis have at least 10⁴ higher
+From the plot I can see that there are some genes with a very high positive log fold change value and that there are some genes that have a very low log fold change value. This would mean that the genes on the y-axis have at least 10⁴ higher expression values in the continous condition than in the batch condition and that the genes on the x-axis have at least 10⁴ lower expression values in the continious condition. The following table shows which genes were over expressed for the two conditions:
+
