@@ -1,1 +1,2 @@
 ## Final discussion and conclusions
+In this project I had two questions, what is the genome of the bacteria Leptosprillum ferriphilum and what genes are expressed when growing on a substrate matching biomining conditions? I was able to answer both questions since I have a whole genome of the bacteria and I know what genes were expressed more in the culture that grew on chalcopyrite. Therefore the project was succesful. 
