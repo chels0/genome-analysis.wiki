@@ -40,7 +40,7 @@ From the plot I can see that there are some genes with a very high positive log 
 |Flagellar biosynthetic protein FlhB         |Flagellar biosynthesis                                              |
 |Flagellar FliL protein                      |Flagellar biosynthesis                                              |
 
-
+The original article found that the batch cultures had decreased ATP synthesis compared to the continuous 
 
 
 
