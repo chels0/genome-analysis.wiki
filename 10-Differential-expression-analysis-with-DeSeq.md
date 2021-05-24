@@ -14,7 +14,7 @@ grep -vwE "(hypothetical protein)" negative_log_change.txt > negative_log_change
 ## Results
 The result is visualized in a MA-plot where each dot represents a gene. The x-axis is the mean amount of reads and on the y-axis is the log fold change for each gene. Log fold change is how the quantity changes from one condition to the other in logarithmic scale. In this case, the continuous condition is compared to the batch condition so the log fold change is how much the expression for the continuous culture is increased or decreased compared to the batch condition. On the positive y-axis the continuous culture has increased gene expression for each gene while on the negative y-axis the continuous culture has decreased gene expression for these genes. 
 
-(PLOT)
+![](https://github.com/chels0/genome-analysis/blob/main/analysis/10_deseq/10_diff_exp_MA_plot.png)
 
 Along with the plot, DEseq2 also outputted a [report](https://github.com/chels0/genome-analysis/blob/main/analysis/10_deseq/10_DiffExp_analysis_report.html) where each of the genes and their log fold change value is shown.
 
