@@ -16,9 +16,9 @@ The result is visualized in a MA-plot where each dot represents a gene. The x-ax
 
 (PLOT)
 
-Along with the plot, DEseq2 also outputted a report where each of the genes and their log fold change value is shown.
+Along with the plot, DEseq2 also outputted a [report](https://github.com/chels0/genome-analysis/blob/main/analysis/10_deseq/10_DiffExp_analysis_report.html) where each of the genes and their log fold change value is shown.
 
-Information from the report was used to create two files for genes with positive and negative log fold change values where the gene product is shown.
+Information from the report was used to create two files for genes with [positive](https://github.com/chels0/genome-analysis/blob/main/analysis/10_deseq/positive_fold_change.txt) and [negative](https://github.com/chels0/genome-analysis/blob/main/analysis/10_deseq/negative_fold_change.txt) log fold change values where the gene product is shown.
 
 ## Discussion 
 From the plot I can see that there are some genes with a very high positive log fold change value and that there are some genes that have a very low log fold change value. This would mean that the genes on the y-axis have at least 10⁴ higher expression values in the continous condition than in the batch condition and that the genes on the x-axis have at least 10⁴ lower expression values in the continious condition. The following tables shows which genes were over expressed for the two conditions and what their basic function is. Note that the function for each of the gene product was not determined in this particular species of bacteria.
