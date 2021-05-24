@@ -1,5 +1,5 @@
 ## MUMmerplot description
-MUMmerplot uses data from MUMmer (among others) to generate dot plots between two assemblies. By comparing my assembled genome to another assemble of the same species, I can get an idea of how good my assemble is. Mummer is a software that takes contig data from assembled genomes as input and outputs a mums file that MUMmerplot uses. Mummer compares the genomes. 
+MUMmerplot uses data from MUMmer (among others) to generate dot plots between two assemblies. By comparing my assembled genome to another assembly of the same species, I can get an idea of how good my assembly is. Mummer is a software that takes contig data from assembled genomes as input and outputs a mums file that MUMmerplot uses. MUMmer compares the genomes. 
 
 ## [Quast](https://github.com/ablab/quast) description
 Quast is a tool for validating genomes through various parameters. It can be used with or without a reference genome.
@@ -47,4 +47,4 @@ The results from quast is a [pdf](https://github.com/chels0/genome-analysis/blob
 ## Discussion
 The results from Quast and MUMmerplot compliments each other as Quast provides some more technical details about the assembly while MUMmerplot shows graphically how well the assembly matches the reference. The MUMmerplot is split into two equal lines, meaning that the circular DNA of the bacteria got cut at a different place than the reference. But since there is symmetry among the lines, you can see that my assembly matches the reference very well and therefore, assuming that the reference is correct, I can draw the conclusion that my assembly is correct as well. 
 
-Quast shows that the reads all made up 2 contigs, where one is very long. Since the authors of the original article has one short contig which they believed were contamintion, my big contig is probably the entire bacteria genome. The fact that the entire genome was one contigous sequence implies that there is good overlapping.
+Quast shows that the reads make up 2 contigs, where one is very long. Since the authors of the original article has the same amount of contigs and they beliebed that the short contig was a contamintion, my short contig is probably the same as this.
