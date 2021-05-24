@@ -12,6 +12,8 @@ The figures show flow charts for how the analyses will be performed where each n
 
 ## **Time frame**
 
+https://github.com/chels0/genome-analysis/blob/main/schedule.png
+
 ## **Data info**
 I will be handling PacBio long read DNA sequencing data as well as Illumina RNA sequence data. 
 
